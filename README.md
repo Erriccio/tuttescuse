@@ -59,3 +59,7 @@ Per verificare il comportamento:
 3. Premi `Genera scuse`.
 4. Controlla che la richiesta principale sia verso `https://jadgpt.onrender.com/chat`.
 5. Vai in `Application` / `Storage` e verifica che il sito non imposti cookie, localStorage o sessionStorage.
+
+## Licenza
+
+Progetto personale. Aggiungi qui una licenza se vuoi pubblicarlo come open source.
